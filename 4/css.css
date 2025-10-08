@@ -1,0 +1,25 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+.container{
+  border: 2px dashed gray;
+}
+.container::after{
+  content: "";
+  display: block;
+  clear: both;
+}
+.lewy{
+float: left;
+width: 48%;
+background-color: lightblue;
+height: 100px;
+}
+.prawy{
+float: right;
+width: 48%;
+background-color: lightgreen;
+height: 100px;
+}

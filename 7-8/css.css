@@ -1,0 +1,17 @@
+*{
+padding: 0;
+margin: 0;
+box-sizing: border-box;
+}
+.kolumna{
+float: left;
+width: 30%;
+margin: 1.5%;
+background-color: lightgreen;
+border: solid 2px green;
+height: 300px;
+padding: 10px;
+}
+.cf{
+	clear: both;
+}

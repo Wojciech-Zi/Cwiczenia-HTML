@@ -1,0 +1,48 @@
+*{
+padding: 0;
+margin: 0;
+box-sizing: border-box;
+}
+header{
+height: 100px;
+width: 100%;
+float: left;
+background: linear-gradient(to right, #5f7df3, #7e4bd4);
+color: white;
+text-align: center;
+padding: 30px;
+}
+menu{
+height: 50px;
+color: white;
+background-color: rgb(63, 63, 117);
+float: left;
+width: 100%;
+text-align: center;
+padding: 15px;
+}
+#lewa{
+width: 25%;
+height: 200px;
+float: left;
+background-color: lightgray;
+padding: 30px;
+}
+#prawy{
+width: 73%;
+height: 200px;
+float: right;
+background-color: beige;
+padding: 30px;
+}
+footer
+{
+clear: both;
+background-color: rgb(63, 63, 117);
+float: left;
+text-align: center;
+height: 60px;
+width: 100%;
+color: white;
+padding: 20px;
+}
